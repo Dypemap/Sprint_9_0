@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","0","Создание рецепта и отображение карточки","test","Fri Jun 05 18:10:37 MSK 2026","broken","Fri Jun 05 18:10:37 MSK 2026","TestCreateRecipe","test_create_recipe","",""
+"","2063","Создание аккаунта и переход на страницу авторизации","test","Fri Jun 05 18:11:09 MSK 2026","passed","Fri Jun 05 18:11:11 MSK 2026","TestSignup","test_signup","",""
+"","1447","Авторизация и переход на главную страницу","test","Fri Jun 05 18:11:05 MSK 2026","broken","Fri Jun 05 18:11:06 MSK 2026","TestSignin","test_signin","",""
