@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+allure-results/
+!allure-report/
+.pytest_cache/
+tmp20260605.md
